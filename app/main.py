@@ -13,6 +13,8 @@ from pydantic import BaseModel
 # Import config from separate file
 from config import config
 
+import utils.transport
+import utils.session
 # Create FastAPI app using config values
 app = FastAPI(
     title=config.API_TITLE,
